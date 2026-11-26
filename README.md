@@ -24,9 +24,4 @@ To execute a test on any live website domain directly from the notebook:
 ```python
 test_real_url(\"https://your-target-website.com\")
 ```
-"""
 
-with open('README.md', 'w') as f:
-    f.write(readme_content.strip())
-
-print("README.md file successfully created in your workspace!")
